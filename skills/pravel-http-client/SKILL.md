@@ -8,7 +8,7 @@ description: "Outgoing HTTP calls for pravel (Rust), the counterpart of @nestjs/
 ## Install
 
 ```toml
-pravel-http-client = { git = "https://github.com/praveldev/http-client" }
+pravel-http-client = "0.1.0"
 ```
 
 Or `pravel add pravel-http-client`. To mock in tests, add `pravel-testing`, `bytes = "1"` and `http = "1"`.

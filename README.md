@@ -1,4 +1,4 @@
-![Pravel HTTP Client: calls to other services, with safe defaults](assets/banner.png)
+![Pravel HTTP Client: calls to other services, with safe defaults](https://raw.githubusercontent.com/praveldev/http-client/main/assets/banner.png)
 
 # Pravel HTTP Client
 
@@ -6,12 +6,12 @@
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license)
 [![Rust 1.100+](https://img.shields.io/badge/rust-1.100%2B-orange.svg)](Cargo.toml)
 
-> **Status: in development and not ready for production.** `pravel-http-client` is an extension of [Pravel](https://github.com/praveldev/pravel), a Rust framework with the structure of NestJS. It is not on crates.io, and its API may change before 1.0.
+> **Status: in development and not ready for production.** `pravel-http-client` is an extension of [Pravel](https://github.com/praveldev/pravel), a Rust framework with the structure of NestJS. Its API may change before 1.0.
 
 `pravel-http-client` is the counterpart of `@nestjs/axios`, on `reqwest`. It adds a timeout, a limit for answers, a base URL that a request cannot leave, errors without secrets and tests without a network. Every Rust block on this page is a doctest.
 
 ```toml
-pravel-http-client = { git = "https://github.com/praveldev/http-client" }
+pravel-http-client = "0.1.0"
 ```
 
 **Encode a value of a user before it goes into the URL.** A `/`, `?` or `#` in it changes which route below the base URL is called. Pass it with `query(..)`, which encodes it, or accept only the characters that you expect.
